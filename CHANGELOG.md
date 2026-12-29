@@ -1,3 +1,7 @@
+## 0.3.0 (unreleased)
+
+- Dropped support for PHP < 8.3
+
 ## 0.2.0 (2025-06-24)
 
 - Added `maxDepth` and `maxCount` options
